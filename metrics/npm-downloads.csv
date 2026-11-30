@@ -939,3 +939,7 @@ date,package,daily,weekly,monthly
 2026-11-29,@agentsid/mcp-scanner,1,16,105
 2026-11-29,@agentsid/sdk,1,12,26
 2026-11-29,@agentsid/proxy,1,8,28
+2026-11-30,@agentsid/scanner,6,18,81
+2026-11-30,@agentsid/mcp-scanner,8,17,113
+2026-11-30,@agentsid/sdk,1,10,27
+2026-11-30,@agentsid/proxy,2,7,30
