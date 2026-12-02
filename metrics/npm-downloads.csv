@@ -943,3 +943,7 @@ date,package,daily,weekly,monthly
 2026-11-30,@agentsid/mcp-scanner,8,17,113
 2026-11-30,@agentsid/sdk,1,10,27
 2026-11-30,@agentsid/proxy,2,7,30
+2026-12-02,@agentsid/scanner,0,17,81
+2026-12-02,@agentsid/mcp-scanner,0,15,113
+2026-12-02,@agentsid/sdk,0,10,27
+2026-12-02,@agentsid/proxy,0,7,30
