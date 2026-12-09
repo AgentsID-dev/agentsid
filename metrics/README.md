@@ -1,35 +1,35 @@
 # AgentsID — Download Metrics
 
-> Auto-updated daily by GitHub Actions. Last run: **2026-12-08**
+> Auto-updated daily by GitHub Actions. Last run: **2026-12-09**
 
 ## Totals
 
 | Period | Downloads |
 |--------|-----------|
-| Last 24h | **13** |
-| Last 7 days | **143** |
-| Last 30 days | **362** |
+| Last 24h | **14** |
+| Last 7 days | **87** |
+| Last 30 days | **369** |
 
 ## By Package
 
 | Package | Daily | Weekly | Monthly |
 |---------|------:|-------:|--------:|
-| `@agentsid/scanner` | 4 | 86 | 159 |
-| `@agentsid/mcp-scanner` | 4 | 31 | 129 |
-| `@agentsid/sdk` | 3 | 13 | 37 |
-| `@agentsid/proxy` | 2 | 13 | 37 |
+| `@agentsid/scanner` | 5 | 32 | 161 |
+| `@agentsid/mcp-scanner` | 3 | 27 | 129 |
+| `@agentsid/sdk` | 3 | 14 | 40 |
+| `@agentsid/proxy` | 3 | 14 | 39 |
 
 ## 7-Day Trend
 
 | Date | Total Daily Downloads |
 |------|---------------------:|
-| 2026-12-02 | 0 ▏ |
 | 2026-12-03 | 70 ██████████████ |
 | 2026-12-04 | 6 █ |
 | 2026-12-05 | 0 ▏ |
 | 2026-12-06 | 13 ██ |
 | 2026-12-07 | 6 █ |
 | 2026-12-08 | 13 ██ |
+| 2026-12-09 | 14 ██ |
 
 ---
 
