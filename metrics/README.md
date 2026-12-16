@@ -6,18 +6,18 @@
 
 | Period | Downloads |
 |--------|-----------|
-| Last 24h | **26** |
-| Last 7 days | **165** |
-| Last 30 days | **448** |
+| Last 24h | **1** |
+| Last 7 days | **152** |
+| Last 30 days | **445** |
 
 ## By Package
 
 | Package | Daily | Weekly | Monthly |
 |---------|------:|-------:|--------:|
-| `@agentsid/scanner` | 20 | 74 | 207 |
-| `@agentsid/mcp-scanner` | 1 | 58 | 150 |
-| `@agentsid/sdk` | 0 | 14 | 44 |
-| `@agentsid/proxy` | 5 | 19 | 47 |
+| `@agentsid/scanner` | 1 | 70 | 207 |
+| `@agentsid/mcp-scanner` | 0 | 55 | 148 |
+| `@agentsid/sdk` | 0 | 11 | 44 |
+| `@agentsid/proxy` | 0 | 16 | 46 |
 
 ## 7-Day Trend
 
@@ -29,7 +29,7 @@
 | 2026-12-12 | 9 █ |
 | 2026-12-13 | 19 ███ |
 | 2026-12-14 | 70 ██████████████ |
-| 2026-12-16 | 26 █████ |
+| 2026-12-16 | 27 █████ |
 
 ---
 
