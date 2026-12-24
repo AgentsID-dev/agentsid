@@ -1031,3 +1031,7 @@ date,package,daily,weekly,monthly
 2026-12-23,@agentsid/mcp-scanner,0,36,142
 2026-12-23,@agentsid/sdk,2,11,48
 2026-12-23,@agentsid/proxy,2,11,50
+2026-12-24,@agentsid/scanner,14,45,232
+2026-12-24,@agentsid/mcp-scanner,12,39,152
+2026-12-24,@agentsid/sdk,4,13,52
+2026-12-24,@agentsid/proxy,1,9,51
